@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Web Moderna - Portafolio Interactivo</title>
+    <link rel="stylesheet" href="nueva-pagina.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">Mi Portafolio</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#sobre-mi" class="nav-link">Sobre Mí</a></li>
+                <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                <li><a href="#galeria" class="nav-link">Galería</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Hero -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Bienvenido a Mi Mundo Digital</h1>
+            <p class="hero-subtitle">Creando experiencias web únicas y memorables</p>
+            <button class="btn-primary" id="ctaButton">Comenzar Ahora</button>
+        </div>
+        <div class="hero-animation">
+            <div class="circle circle-1"></div>
+            <div class="circle circle-2"></div>
+            <div class="circle circle-3"></div>
+        </div>
+    </section>
+
+    <!-- Sección Sobre Mí -->
+    <section id="sobre-mi" class="about">
+        <div class="container">
+            <h2 class="section-title">Sobre Mí</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Soy un desarrollador web apasionado por crear experiencias digitales innovadoras. Con años de experiencia en diseño y desarrollo, me especializo en transformar ideas en realidades digitales impactantes.</p>
+                    <p>Mi enfoque combina creatividad, tecnología y atención al detalle para entregar proyectos que superan las expectativas.</p>
+                    <div class="skills">
+                        <div class="skill-item">
+                            <span class="skill-name">HTML/CSS</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Diseño UI/UX</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="#6366f1" d="M44.7,-76.4C58.8,-69.2,71.8,-59.1,79.6,-45.8C87.4,-32.6,90,-16.3,88.5,-0.9C87,14.6,81.4,29.2,73.1,42.8C64.8,56.4,53.8,69,39.8,76.8C25.8,84.6,8.8,87.6,-7.1,87.1C-23,86.6,-37.9,82.6,-51.3,75.1C-64.7,67.6,-76.6,56.6,-83.8,43.1C-91,29.6,-93.5,13.8,-91.7,-1.3C-89.9,-16.4,-83.8,-30.8,-75.3,-43.8C-66.8,-56.8,-55.9,-68.4,-42.7,-76.1C-29.5,-83.8,-14.7,-87.6,0.3,-88.2C15.3,-88.8,30.6,-83.6,44.7,-76.4Z" transform="translate(100 100)" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Servicios -->
+    <section id="servicios" class="services">
+        <div class="container">
+            <h2 class="section-title">Mis Servicios</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3>Diseño Web</h3>
+                    <p>Creación de diseños modernos y atractivos que capturan la esencia de tu marca.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💻</div>
+                    <h3>Desarrollo Frontend</h3>
+                    <p>Desarrollo de interfaces interactivas y responsivas con las últimas tecnologías.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚀</div>
+                    <h3>Optimización</h3>
+                    <p>Mejora del rendimiento y velocidad de carga de tu sitio web.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📱</div>
+                    <h3>Diseño Responsivo</h3>
+                    <p>Sitios web que se adaptan perfectamente a cualquier dispositivo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Galería -->
+    <section id="galeria" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Galería de Proyectos</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="web">
+                    <div class="gallery-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <span>Proyecto 1</span>
+                        </div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Sitio Web Corporativo</h3>
+                        <p>Diseño moderno y profesional</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="design">
+                    <div class="gallery-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <span>Proyecto 2</span>
+                        </div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>App Móvil</h3>
+                        <p>Interfaz intuitiva y elegante</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="web">
+                    <div class="gallery-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <span>Proyecto 3</span>
+                        </div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>E-commerce</h3>
+                        <p>Tienda online completa</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="design">
+                    <div class="gallery-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                            <span>Proyecto 4</span>
+                        </div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Landing Page</h3>
+                        <p>Conversión optimizada</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contáctame</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Hablemos de tu proyecto</h3>
+                    <p>Estoy disponible para nuevos proyectos y colaboraciones. No dudes en contactarme.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <span>correo@ejemplo.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📱</span>
+                            <span>+34 123 456 789</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span>Madrid, España</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="nombre" placeholder="Tu Nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Tu Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="mensaje" rows="5" placeholder="Tu Mensaje" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Enviar Mensaje</button>
+                    <div class="form-message" id="formMessage"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 Mi Portafolio. Todos los derechos reservados.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link">LinkedIn</a>
+                    <a href="#" class="social-link">GitHub</a>
+                    <a href="#" class="social-link">Twitter</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón Scroll to Top -->
+    <button class="scroll-top" id="scrollTop">↑</button>
+
+    <script src="nueva-pagina.js"></script>
+</body>
+</html>
